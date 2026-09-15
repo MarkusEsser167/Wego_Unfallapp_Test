@@ -1,6 +1,6 @@
 // Eigener Cache-Name: Test und Produktiv liegen auf derselben Origin
 // (markusesser167.github.io) und teilen sich den Cache-Speicher.
-const CACHE = 'wego-unfallapp-test-v3';
+const CACHE = 'wego-unfallapp-test-v4';
 const CACHE_PREFIX = 'wego-unfallapp-test-';
 const FILES = [
   './',
@@ -9,7 +9,11 @@ const FILES = [
   './icon-192.png',
   './icon-512.png',
   './ndl.json',
-  './stapler.json'
+  './stapler.json',
+  // Ohne diese beiden Dateien laesst sich offline kein Bericht erzeugen:
+  // jsPDF baut das PDF, JSZip das Word-Dokument.
+  './lib/jspdf.umd.min.js',
+  './lib/jszip.min.js'
 ];
 
 self.addEventListener('install', e => {
