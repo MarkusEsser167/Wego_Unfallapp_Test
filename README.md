@@ -20,7 +20,7 @@ Die App startet mit einer Auswahl:
 
 | Bereich | Für was | Stammdaten |
 |---|---|---|
-| **Fuhrpark** | Unfall mit LKW oder PKW – mit Unfallgegner, Zeugen, Polizei, Versicherung | Webfleet (live) |
+| **Fuhrpark** | Unfall mit LKW oder Kleintransporter – mit Unfallgegner, Zeugen, Polizei, Versicherung | Webfleet (live) |
 | **Lager** | Schaden mit einem Gabelstapler | `stapler.json` (295 Geräte) |
 
 Beide Bereiche teilen sich Fotoaufnahme, Zusammenfassung, PDF- und
