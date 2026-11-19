@@ -1,6 +1,6 @@
 // Eigener Cache-Name: Test und Produktiv liegen auf derselben Origin
 // (markusesser167.github.io) und teilen sich den Cache-Speicher.
-const CACHE = 'wego-unfallapp-test-v8';
+const CACHE = 'wego-unfallapp-test-v9';
 const CACHE_PREFIX = 'wego-unfallapp-test-';
 const FILES = [
   './',
