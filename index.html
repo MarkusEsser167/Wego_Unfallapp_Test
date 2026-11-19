@@ -76,7 +76,6 @@
     textarea:disabled { background: #f2f5f7; }
     .kein-cb { display: flex; align-items: center; gap: 8px; margin: 7px 0 0; font-size: 13px; font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--text); cursor: pointer; }
     .kein-cb input { width: 20px; height: 20px; padding: 0; margin: 0; flex: 0 0 auto; -webkit-appearance: checkbox; appearance: auto; accent-color: var(--ci-cobalt); }
-    .dmg.aus { opacity: .35; cursor: not-allowed; }
     .foto-hint { margin-top: 6px; font-size: 12px; color: var(--ci-cobalt); font-family: Tahoma, sans-serif; }
     .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 
@@ -621,7 +620,6 @@
 
   <div class="info">ℹ️ Bei Personenschaden: Sofort Notruf <strong>112</strong> rufen und Ersthelfer verständigen!</div>
 
-  <div class="info" id="lKeinFremdInfo" style="display:none">ℹ️ „Fremdes Eigentum“ ist nicht wählbar – in Schritt 2 wurde „Kein Schaden Unfallgegner“ angekreuzt.</div>
   <div class="fg">
     <label><span>Betroffen ist</span> <span class="req">*</span></label>
     <div class="dmg-grid" id="lBetGrid">
@@ -1425,21 +1423,7 @@ function keinSchaden(cb) {
   if (!ta) return;
   ta.disabled = cb.checked;
   ta.style.opacity = cb.checked ? '.45' : '';
-  fremdschadenAbgleich();
   if (typeof entwurfSpeichernSpaeter === 'function') entwurfSpeichernSpaeter();
-}
-// Folgen von "Kein Schaden Unfallgegner" fuer Schritt 3 - nur im Lager:
-// Kachel "Fremdes Eigentum" gesperrt. Im Fuhrpark bleibt der Unfallgegner
-// in Schritt 3 immer Pflicht (Entscheidung Markus, 19.11.2026).
-function fremdschadenAbgleich() {
-  const lk = document.getElementById('lFremdKein');
-  const sach = document.querySelector('#lBetGrid .dmg[data-bet="sach"]');
-  if (lk && sach) {
-    sach.classList.toggle('aus', lk.checked);
-    if (lk.checked) sach.classList.remove('sel');
-    document.getElementById('lKeinFremdInfo').style.display = lk.checked ? 'block' : 'none';
-    onBetChange();
-  }
 }
 // Wert fuer den Bericht (immer Deutsch): Freitext oder "Kein ... Schaden".
 function schadenText(id) {
@@ -1666,10 +1650,6 @@ const BET_NAMEN = {
 };
 
 function toggleBet(el) {
-  if (el.classList.contains('aus')) {
-    toast('„Fremdes Eigentum“ ist nicht wählbar – in Schritt 2 wurde „Kein Schaden Unfallgegner“ angekreuzt', 'err');
-    return;
-  }
   el.classList.toggle('sel');
   onBetChange();
 }
