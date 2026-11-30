@@ -1,5 +1,5 @@
 {
- "stand": "28.08.2026",
+ "stand": "30.11.2026",
  "art": "Stapler",
  "geraete": [
   {
@@ -10,12 +10,6 @@
   },
   {
    "nr": "H25-01579",
-   "ndl": "101",
-   "ndlName": "Niederlassung Bremen",
-   "typ": "Linde 1252-01 E25"
-  },
-  {
-   "nr": "H25_101_01",
    "ndl": "101",
    "ndlName": "Niederlassung Bremen",
    "typ": "Linde 1252-01 E25"
@@ -93,34 +87,16 @@
    "typ": "Linde 393 H 35 D"
   },
   {
-   "nr": "H35-01375",
-   "ndl": "104",
-   "ndlName": "Niederlassung Herford",
-   "typ": "Linde 387 E 35 L"
-  },
-  {
-   "nr": "H35-14652",
-   "ndl": "104",
-   "ndlName": "Niederlassung Herford",
-   "typ": "Linde 1252-01 E35HL"
-  },
-  {
-   "nr": "H40-02318",
-   "ndl": "104",
-   "ndlName": "Niederlassung Herford",
-   "typ": "Linde 394 H 40 D"
-  },
-  {
-   "nr": "H40-02758",
-   "ndl": "104",
-   "ndlName": "Niederlassung Herford",
-   "typ": "Linde 394 H 40 D"
-  },
-  {
    "nr": "H10-40418",
    "ndl": "105",
    "ndlName": "Niederlassung Paderborn",
    "typ": "Linde  1167 MM10"
+  },
+  {
+   "nr": "H35-01375",
+   "ndl": "105",
+   "ndlName": "Niederlassung Paderborn",
+   "typ": "Linde 387 E 35 L"
   },
   {
    "nr": "H40-00446",
@@ -130,6 +106,12 @@
   },
   {
    "nr": "H40-01191",
+   "ndl": "105",
+   "ndlName": "Niederlassung Paderborn",
+   "typ": "Linde 394 H 40 D"
+  },
+  {
+   "nr": "H40-02318",
    "ndl": "105",
    "ndlName": "Niederlassung Paderborn",
    "typ": "Linde 394 H 40 D"
@@ -261,12 +243,6 @@
    "typ": "Linde 393 H 35 D"
   },
   {
-   "nr": "H35-02138",
-   "ndl": "110",
-   "ndlName": "Niederlassung Magdeburg",
-   "typ": "Linde 393 H 35 D"
-  },
-  {
    "nr": "H35-10785",
    "ndl": "110",
    "ndlName": "Niederlassung Magdeburg",
@@ -283,12 +259,6 @@
    "ndl": "111",
    "ndlName": "Niederlassung Berlin",
    "typ": "Linde 387 E 30 L"
-  },
-  {
-   "nr": "H30-02842",
-   "ndl": "111",
-   "ndlName": "Niederlassung Berlin",
-   "typ": "Linde 393 H 30 D"
   },
   {
    "nr": "H30-03202",
@@ -519,12 +489,6 @@
    "typ": "Linde 387 E 25 L"
   },
   {
-   "nr": "H25-03536",
-   "ndl": "122",
-   "ndlName": "Niederlassung Leipzig",
-   "typ": "Linde 393 H 30 D"
-  },
-  {
    "nr": "H35-00086",
    "ndl": "122",
    "ndlName": "Niederlassung Leipzig",
@@ -556,18 +520,6 @@
   },
   {
    "nr": "H35-10626",
-   "ndl": "122",
-   "ndlName": "Niederlassung Leipzig",
-   "typ": "Linde 1252-01 E35L"
-  },
-  {
-   "nr": "H35_122_01",
-   "ndl": "122",
-   "ndlName": "Niederlassung Leipzig",
-   "typ": "Linde 1252-01 E35HL"
-  },
-  {
-   "nr": "H35_122_02",
    "ndl": "122",
    "ndlName": "Niederlassung Leipzig",
    "typ": "Linde 1252-01 E35L"
@@ -621,12 +573,6 @@
    "typ": "Linde 1252-01 E35L"
   },
   {
-   "nr": "H18-11087",
-   "ndl": "151",
-   "ndlName": "Niederlassung Chemnitz",
-   "typ": "Linde  386-02 E 18 PH"
-  },
-  {
    "nr": "H20-02013",
    "ndl": "151",
    "ndlName": "Niederlassung Chemnitz",
@@ -658,12 +604,6 @@
   },
   {
    "nr": "H35-05037",
-   "ndl": "411",
-   "ndlName": "Außenlager München-Sendling Wego",
-   "typ": "Linde 393 H 35 D"
-  },
-  {
-   "nr": "H35-05524",
    "ndl": "411",
    "ndlName": "Außenlager München-Sendling Wego",
    "typ": "Linde 393 H 35 D"
@@ -703,12 +643,6 @@
    "ndl": "417",
    "ndlName": "Außenlager Olching VTI",
    "typ": "Linde 1133-03 MT 15"
-  },
-  {
-   "nr": "H16-01474",
-   "ndl": "809",
-   "ndlName": "Niederlassung Folienhandel",
-   "typ": "Linde  1174-00 L 16 R"
   },
   {
    "nr": "H15-40566",
@@ -1119,12 +1053,6 @@
    "typ": "Linde 392 H 25 T"
   },
   {
-   "nr": "H30-00402",
-   "ndl": "844",
-   "ndlName": "Niederlassung Dresden",
-   "typ": "Linde 393 H 30 D"
-  },
-  {
    "nr": "H30-01952",
    "ndl": "844",
    "ndlName": "Niederlassung Dresden",
@@ -1155,12 +1083,6 @@
    "typ": "Linde 393-02 H35T"
   },
   {
-   "nr": "H35-02262",
-   "ndl": "844",
-   "ndlName": "Niederlassung Dresden",
-   "typ": "Linde 393 H 35 T"
-  },
-  {
    "nr": "H35-04417",
    "ndl": "844",
    "ndlName": "Niederlassung Dresden",
@@ -1173,12 +1095,6 @@
    "typ": "Linde 1254-01 E 40/600HL"
   },
   {
-   "nr": "H30-03402",
-   "ndl": "845",
-   "ndlName": "Niederlassung Bautzen",
-   "typ": "Linde 393 H 30 D"
-  },
-  {
    "nr": "H35-00341",
    "ndl": "845",
    "ndlName": "Niederlassung Bautzen",
@@ -1189,12 +1105,6 @@
    "ndl": "845",
    "ndlName": "Niederlassung Bautzen",
    "typ": "Linde 387-00 E35HL"
-  },
-  {
-   "nr": "H30-03530",
-   "ndl": "848",
-   "ndlName": "Niederlassung Merzig",
-   "typ": "Linde 393 H 30 T"
   },
   {
    "nr": "H35-01753",
@@ -1219,12 +1129,6 @@
    "ndl": "848",
    "ndlName": "Niederlassung Merzig",
    "typ": "Linde 1252-01 E35L"
-  },
-  {
-   "nr": "H30-03489",
-   "ndl": "867",
-   "ndlName": "Niederlassung Schwerin",
-   "typ": "Linde 393 H 30 T"
   },
   {
    "nr": "H35-00337",
@@ -1311,22 +1215,16 @@
    "typ": "Linde 393-02 H35D"
   },
   {
-   "nr": "H35_873_01",
+   "nr": "H40-02758",
    "ndl": "873",
    "ndlName": "Niederlassung München Eching Wego",
-   "typ": "Linde 1252-01 E35HL"
+   "typ": "Linde 394 H 40 D"
   },
   {
    "nr": "H40-03402",
    "ndl": "873",
    "ndlName": "Niederlassung München Eching Wego",
    "typ": "Linde 394-02 H 40 D EVO"
-  },
-  {
-   "nr": "H25-01975",
-   "ndl": "875",
-   "ndlName": "Außenlager Suhl Wego",
-   "typ": "Linde 392 H 25 T"
   },
   {
    "nr": "H35-00563",
@@ -1339,12 +1237,6 @@
    "ndl": "875",
    "ndlName": "Außenlager Suhl Wego",
    "typ": "Linde 1252-01 E35L"
-  },
-  {
-   "nr": "H30-03508",
-   "ndl": "878",
-   "ndlName": "Niederlassung Erfurt",
-   "typ": "Linde 393 H 30 T"
   },
   {
    "nr": "H30-53285",
@@ -1393,12 +1285,6 @@
    "ndl": "880",
    "ndlName": "Niederlassung Gießen",
    "typ": "Linde 387 E 25"
-  },
-  {
-   "nr": "H25-00200",
-   "ndl": "880",
-   "ndlName": "Niederlassung Gießen",
-   "typ": "Nissan LX 25 G"
   },
   {
    "nr": "H25-00286",
@@ -1509,6 +1395,12 @@
    "typ": "Linde  1173-00 L 16 AP"
   },
   {
+   "nr": "H16-01474",
+   "ndl": "885",
+   "ndlName": "Niederlassung Viernheim",
+   "typ": "Linde  1174-00 L 16 R"
+  },
+  {
    "nr": "H16-01523",
    "ndl": "885",
    "ndlName": "Niederlassung Viernheim",
@@ -1609,12 +1501,6 @@
    "ndl": "887",
    "ndlName": "Niederlassungen Ettlingen vti",
    "typ": "Linde 387 E 35 HL"
-  },
-  {
-   "nr": "H10-02823",
-   "ndl": "889",
-   "ndlName": "Niederlassung Köfering-Regensburg",
-   "typ": "Linde 1172 L10 Mitgänger Hochhubwagen"
   },
   {
    "nr": "H14-02024",
@@ -1753,6 +1639,12 @@
    "ndl": "896",
    "ndlName": "Niederlassung Köln-Rodenkirchen",
    "typ": "Linde 393 H 35 T"
+  },
+  {
+   "nr": "H35-14652",
+   "ndl": "896",
+   "ndlName": "Niederlassung Köln-Rodenkirchen",
+   "typ": "Linde 1252-01 E35HL"
   },
   {
    "nr": "H20-00422",
